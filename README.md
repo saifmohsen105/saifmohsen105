@@ -8,13 +8,13 @@
 
 <h2 align="center">👋 Hey there, I'm Saif</h2>
 <p align="center">
-  💻 Full-Stack Developer | 🅰️ Angular · Node.js · Supabase | 🚀 Shipping production platforms
+  💻 Full-Stack Developer | 🅰️ Angular · Node.js/Express · Supabase/PostgreSQL
 </p>
 
 ---
 
 ## 🚀 About Me
-- 🧩 Full-Stack Developer building production e-commerce, marketplace, and SaaS platforms end-to-end
+- 🧩 Full-Stack Developer with two years of production experience across Angular/SSR frontends and Node.js/Express APIs
 - 💼 Currently building at **Stint** and **EXGATE**
 - 🧑‍💻 Also work as a **Freelance Full-Stack Developer** (UK/ES markets)
 - 🎓 Continuously leveling up backend skills with **.NET Core**
@@ -26,6 +26,7 @@
 
 ### 💻 Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -69,13 +70,14 @@
 
 | Project | Description | Tech Used |
 |---|---|---|
-| 🏠 **HomeExpand** | Full-stack e-commerce platform for home furniture, with admin panel, product variants & bundles | Angular SSR · Express · Supabase/PostgreSQL |
-| 🛍️ **E-Shary** | Multi-vendor B2B marketplace with vendor portal, order management & payment integrations | Angular · Node.js · Fawaterak/Geidea |
-| 🌍 **StintPort** | Bilingual (AR/EN) corporate website with full i18n & SEO optimization | Angular SSR · Tailwind CSS |
-| 🎟️ **Career-In** | Career summit platform with employee registration, CV upload & QR check-in | Angular SSR · Express · Sequelize/MySQL · AWS S3 |
-| 💡 **Excellence Gate** | Corporate & innovation platform with multi-step idea-submission workflow | Angular · Supabase |
-| 🗣️ **Mustasharuna** | Consulting SaaS dashboard with approval workflows & dispute management | Angular · Node.js · Prisma · PostgreSQL |
-| 💄 **F-misk** | Beauty & skincare e-commerce platform for UK/ES markets | Angular SSR · Express 5 · Supabase |
+| 🏠 **Home Expand** | Full-stack furniture e-commerce platform — product variants, bundles, COD checkout with order tracking, and an admin CMS | Angular SSR · Express · Supabase/PostgreSQL |
+| 🛍️ **E-Shary** | Multi-vendor B2B marketplace — vendor portal, storefront, product-customization engine, and catalog/shipping APIs | Angular · Node.js/Express |
+| 🌍 **StintPort** | Bilingual (AR/EN) corporate site with full compile-time i18n and an SSR-safe language switcher | Angular SSR · Tailwind CSS |
+| 🎟️ **Career-In** | Career summit platform — employee registration, CV upload to S3, and QR-based confirmation | Angular SSR · Express · Sequelize/MySQL · AWS S3 |
+| 💡 **Excellence Gate** | Corporate site with a 4-step idea-submission workflow (file upload, validation, privacy consent) | Angular · Supabase |
+| 🗣️ **Mustasharuna** | Consulting SaaS admin dashboard — onboarding, approval workflows, and dispute/revenue reporting | Angular · Node.js/Express · Prisma · PostgreSQL |
+| 🌐 **Mustasharuna Website** | Marketing site migrated from Angular to Next.js static export, with bilingual RTL routing | Next.js 16 |
+| 💄 **F-misk** | Beauty & skincare e-commerce platform for UK/ES markets — storefront, localization, admin API (in development) | Angular SSR · Express 5 · Supabase |
 
 ---
 
@@ -92,6 +94,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifmohsen105&layout=compact&theme=radical" width="48%" />
 </p>
+
 ---
 
 ## 📬 Let's Connect
