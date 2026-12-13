@@ -6,7 +6,7 @@
 
 ---
 
-<h2 align="center">👋 Hey there, I'm Saif Mohsen — aka <i>Flux</i></h2>
+<h2 align="center">👋 Hey there, I'm Saif Mohsen — <i>Flux</i></h2>
 <p align="center">
   💻 Full-Stack Developer | 🅰️ Angular · TypeScript · Node.js/Express · PostgreSQL/Supabase
 </p>
